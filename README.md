@@ -1,6 +1,6 @@
 ### Aparajeet Shadangi
 
-Year-1 Integrated MSc student at Siksha 'O' Anusandhan University (Bhubaneswar, India), working independently on statistical machine learning, PyTorch internals, and C++20/CUDA optimization. Supported by an Emergent Ventures grant (Jan 2026); 1st Place ($5,000) in Kaggle's BenchFlow Static Skills Track (Jul 2026).
+Year-1 Integrated MSc student at Siksha 'O' Anusandhan University (Bhubaneswar, India), working independently on statistical machine learning, PyTorch internals, and C++20/CUDA optimization. Supported by an Emergent Ventures grant (Jan 2026); 1st Place ($5,000) in Kaggle's BenchFlow Static Skills Track (Aug 2026).
 
 #### Selected Repositories & Open Source
 - [`marginal-baseline-eval`](https://github.com/AparajeetS/marginal-baseline-eval) (`mbe-eval` on PyPI): Cross-fitted and block-permutation metric auditing across 780 trained image/LM models and a 153,600-row comparator benchmark.
